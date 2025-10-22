@@ -30,13 +30,13 @@ const BurgerMenu: React.FC = () => {
               Home
             </a>
             <a href="/blog" className={currentPath === "/blog" ? "active" : ""}>
-              Blog
+              Vijesti
             </a>
             <a
               href="/organizations"
               className={currentPath === "/organizations" ? "active" : ""}
             >
-              Aktivnosti
+              Organizacije
             </a>
             <a
               href="/events"
